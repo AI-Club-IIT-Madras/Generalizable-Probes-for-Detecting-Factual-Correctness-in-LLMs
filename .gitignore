@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch and deep learning
+*.pt
+*.pth
+*.npz
+
+# Data and Models
+weights/
+logs/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# OS / editor
+.DS_Store
+.claude/
+
+# Run outputs
+results/
+shap_results*/
