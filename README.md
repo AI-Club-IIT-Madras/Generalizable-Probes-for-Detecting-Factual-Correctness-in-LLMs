@@ -1,6 +1,6 @@
 # Generalizable Probes for Detecting Factual Correctness in LLMs
 
-Code for the paper *Generalizable Probes for Detecting Factual Correctness in LLMs* (arXiv link to be added).
+Code for the paper *Generalizable Probes for Detecting Factual Correctness in LLMs* (arXiv link: https://arxiv.org/abs/2611.39659).
 
 We train probes on residual-stream activations of three instruction-tuned LLMs (Gemma-2-2b-it, Llama-3.2-3B-Instruct, Qwen2.5-3B-Instruct) to detect whether the model's own answers are factually correct. A balanced four-class labelling scheme appends "True" or "False" to each generated answer, so features of the answer alone cannot predict the label. Probes are trained on TriviaQA and tested without retraining on HaluEval and PopQA. We compare a small MLP probe with logistic regression, difference-of-means and LDA (fitted on the full training set, with and without covariance shrinkage), and study SVD-projected probes on Gemma-2-2b-it.
 
